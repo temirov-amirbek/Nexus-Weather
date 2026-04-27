@@ -1,0 +1,13 @@
+{
+  "name": "Nexus Digital Weather",
+  "description": "A professional, multi-language weather application with 15-day forecasts, geolocation, and immersive UI.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "Weather Forecasting",
+    "Geolocation",
+    "Multi-language (UZ, EN, RU)",
+    "PWA Support"
+  ]
+}
